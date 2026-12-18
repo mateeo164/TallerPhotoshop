@@ -1,0 +1,864 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>base</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20261217184418QNF7YU</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20261217184418HE5LOS</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.6</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Taller de Photoshop</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>base</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.6</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1797547788053</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScore</key>
+    <value>5</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_passScoreEveryActivity</key>
+    <value>false</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mxs5jl67-mw0v5arm9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>Portada</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Portada</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs5jl67-mw0v5arm9</odePageId>
+      <odeBlockId>block-mxs5jnia-4kv16jzf9</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs5jl67-mw0v5arm9</odePageId>
+          <odeBlockId>block-mxs5jnia-4kv16jzf9</odeBlockId>
+          <odeIdeviceId>idevice-1797547795136-lt2mpl4by</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>TALLER DE PHOTOSHOP<br />Edición de escenas, fotomontaje y retoque</p>
+<p></p>
+<p>Nombres: Almeida Mateo, Cunguan Jonathan</p>
+<p>En este taller se documentan los ejercicios realizados en Photoshop. Cada sección presenta el enunciado, una breve explicación del procedimiento y el resultado final.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797547795136-lt2mpl4by","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>TALLER DE PHOTOSHOP<br />Edición de escenas, fotomontaje y retoque</p>\n<p></p>\n<p>Nombres: Almeida Mateo, Cunguan Jonathan</p>\n<p>En este taller se documentan los ejercicios realizados en Photoshop. Cada sección presenta el enunciado, una breve explicación del procedimiento y el resultado final.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs5ka1y-1segz0ar7</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>01 · Rebaño</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>01 · Rebaño</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs5ka1y-1segz0ar7</odePageId>
+      <odeBlockId>block-mxs5kd7s-oa5jpid1w</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs5ka1y-1segz0ar7</odePageId>
+          <odeBlockId>block-mxs5kd7s-oa5jpid1w</odeBlockId>
+          <odeIdeviceId>idevice-1797547828455-mk0edm023</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Captura_01_original.png" width="1144" height="656" alt="" />ENUNCIADO<br />En la fotografía del rebaño, realiza un retoque y composición en Photoshop según el ejercicio.</p>
+<p>PROCESO<br />1. Abrí la fotografía y dupliqué la capa original.</p>
+<p><img src="{{context_path}}/content/resources/Captura_01_original.png" width="1144" height="656" alt="" /><br />2. Seleccioné el elemento que debía retirar y limpié el fondo con Rellenar según el contenido.</p>
+<p><img src="{{context_path}}/content/resources/Captura_02_seleccion.png" width="1144" height="656" alt="" /><br />3. Ajusté el área con el Tampón de clonar y revisé los bordes.</p>
+<p><img src="{{context_path}}/content/resources/Captura_03_relleno.png" width="1144" height="656" alt="" /><br />4. Guardé el resultado final en formato PSD.</p>
+<p><img src="{{context_path}}/content/resources/Captura_05_resultado.png" width="1144" height="656" alt="" /></p>
+<p>RESULTADO<br />El montaje final se presenta al terminar el procedimiento.</p>
+<p><img src="{{context_path}}/content/resources/Rebano_final.jpg" width="1144" height="858" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797547828455-mk0edm023","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Captura_01_original.png\" width=\"1144\" height=\"656\" alt=\"\" />ENUNCIADO<br />En la fotografía del rebaño, realiza un retoque y composición en Photoshop según el ejercicio.</p>\n<p>PROCESO<br />1. Abrí la fotografía y dupliqué la capa original.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura_01_original.png\" width=\"1144\" height=\"656\" alt=\"\" /><br />2. Seleccioné el elemento que debía retirar y limpié el fondo con Rellenar según el contenido.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura_02_seleccion.png\" width=\"1144\" height=\"656\" alt=\"\" /><br />3. Ajusté el área con el Tampón de clonar y revisé los bordes.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura_03_relleno.png\" width=\"1144\" height=\"656\" alt=\"\" /><br />4. Guardé el resultado final en formato PSD.</p>\n<p><img src=\"{{context_path}}/content/resources/Captura_05_resultado.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>RESULTADO<br />El montaje final se presenta al terminar el procedimiento.</p>\n<p><img src=\"{{context_path}}/content/resources/Rebano_final.jpg\" width=\"1144\" height=\"858\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxs5ka1y-1segz0ar7</odePageId>
+      <odeBlockId>block-mxs5q7p3-kvyndwzxi</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs5ka1y-1segz0ar7</odePageId>
+          <odeBlockId>block-mxs5q7p3-kvyndwzxi</odeBlockId>
+          <odeIdeviceId>idevice-1797548101238-7m4qnbha6</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs5l8eh-327132a48</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>02 · Peces de coral</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>02 · Peces de coral</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs5l8eh-327132a48</odePageId>
+      <odeBlockId>block-mxs5le27-sgxclkjm2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs5l8eh-327132a48</odePageId>
+          <odeBlockId>block-mxs5le27-sgxclkjm2</odeBlockId>
+          <odeIdeviceId>idevice-1797547876207-dormnrdx0</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ENUNCIADO<br />Realiza el montaje de peces de coral usando las imágenes de trabajo del ejercicio.</p>
+<p>PROCESO<br />Abrí los archivos,</p>
+<p>seleccioné los elementos principales,</p>
+<p><img src="{{context_path}}/content/resources/Coral_Captura_01_original.png" width="1144" height="656" alt="" /></p>
+<p>limpié los bordes,</p>
+<p><img src="{{context_path}}/content/resources/Coral_Captura_02_seleccion.png" width="1144" height="656" alt="" /></p>
+<p>organicé las capas</p>
+<p>y ajusté tamaño y posición.</p>
+<p><img src="{{context_path}}/content/resources/Coral_Captura_03_relleno.png" width="1144" height="656" alt="" /></p>
+<p>Guardé el resultado en PSD.</p>
+<p>RESULTADO FINAL<br />Composición terminada en Photoshop.</p>
+<p><img src="{{context_path}}/content/resources/Peces_de_coral_final.jpg" width="300" height="450" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797547876207-dormnrdx0","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ENUNCIADO<br />Realiza el montaje de peces de coral usando las imágenes de trabajo del ejercicio.</p>\n<p>PROCESO<br />Abrí los archivos,</p>\n<p>seleccioné los elementos principales,</p>\n<p><img src=\"{{context_path}}/content/resources/Coral_Captura_01_original.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>limpié los bordes,</p>\n<p><img src=\"{{context_path}}/content/resources/Coral_Captura_02_seleccion.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>organicé las capas</p>\n<p>y ajusté tamaño y posición.</p>\n<p><img src=\"{{context_path}}/content/resources/Coral_Captura_03_relleno.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>Guardé el resultado en PSD.</p>\n<p>RESULTADO FINAL<br />Composición terminada en Photoshop.</p>\n<p><img src=\"{{context_path}}/content/resources/Peces_de_coral_final.jpg\" width=\"300\" height=\"450\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs5lsfc-ubcmptepe</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>03 · Peces payaso</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>03 · Peces payaso</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs5lsfc-ubcmptepe</odePageId>
+      <odeBlockId>block-mxs5lup8-r0id2m4z0</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs5lsfc-ubcmptepe</odePageId>
+          <odeBlockId>block-mxs5lup8-r0id2m4z0</odeBlockId>
+          <odeIdeviceId>idevice-1797547897772-8vwdqcw0h</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Payasos_Captura_01_original.png" width="1144" height="656" alt="" />ENUNCIADO<br />Trabaja la imagen de peces payaso indicada en el taller.</p>
+<p>PROCESO<br />Abrí la fotografía, preparé una copia de la capa,</p>
+<p><img src="{{context_path}}/content/resources/Payasos_Captura_02_seleccion.png" width="1144" height="656" alt="" /></p>
+<p>seleccioné el sujeto,</p>
+<p><img src="{{context_path}}/content/resources/Payasos_Captura_04_transformacion.png" width="1144" height="656" alt="" /></p>
+<p>corregí los bordes</p>
+<p>y llevé la selección a la composición.</p>
+<p><img src="{{context_path}}/content/resources/Payasos_Captura_05_revision.png" width="1144" height="656" alt="" /></p>
+<p>Ajusté tamaño y ubicación y guardé el PSD.</p>
+<p>RESULTADO FINAL<br />Montaje final realizado en Photoshop.</p>
+<p><img src="{{context_path}}/content/resources/Payasos_Captura_05_revision.png" width="1144" height="656" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797547897772-8vwdqcw0h","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Payasos_Captura_01_original.png\" width=\"1144\" height=\"656\" alt=\"\" />ENUNCIADO<br />Trabaja la imagen de peces payaso indicada en el taller.</p>\n<p>PROCESO<br />Abrí la fotografía, preparé una copia de la capa,</p>\n<p><img src=\"{{context_path}}/content/resources/Payasos_Captura_02_seleccion.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>seleccioné el sujeto,</p>\n<p><img src=\"{{context_path}}/content/resources/Payasos_Captura_04_transformacion.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>corregí los bordes</p>\n<p>y llevé la selección a la composición.</p>\n<p><img src=\"{{context_path}}/content/resources/Payasos_Captura_05_revision.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>Ajusté tamaño y ubicación y guardé el PSD.</p>\n<p>RESULTADO FINAL<br />Montaje final realizado en Photoshop.</p>\n<p><img src=\"{{context_path}}/content/resources/Payasos_Captura_05_revision.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs5m40i-g81ad2w6q</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>04 · Globos aerostáticos</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>04 · Globos aerostáticos</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs5m40i-g81ad2w6q</odePageId>
+      <odeBlockId>block-mxs5m6kd-upa17t4vu</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs5m40i-g81ad2w6q</odePageId>
+          <odeBlockId>block-mxs5m6kd-upa17t4vu</odeBlockId>
+          <odeIdeviceId>idevice-1797547913149-u953xpkwl</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ENUNCIADO<br />Edita la imagen de globos aerostáticos siguiendo las indicaciones del ejercicio.</p>
+<p>PROCESO<br />Abrí el archivo,</p>
+<p><img src="{{context_path}}/content/resources/Globos_Captura_01_original.png" width="1144" height="656" alt="" /></p>
+<p>dupliqué la capa,</p>
+<p><img src="{{context_path}}/content/resources/Globos_Captura_02_seleccion.png" width="1144" height="656" alt="" /></p>
+<p>seleccioné y separé los elementos necesarios,</p>
+<p><img src="{{context_path}}/content/resources/Globos_Captura_04_seleccion_objeto.png" width="1144" height="656" alt="" /></p>
+<p>ajusté la composición con Transformación libre y revisé los bordes.</p>
+<p><img src="{{context_path}}/content/resources/Globos_Captura_07_relleno_aplicado.png" width="1144" height="656" alt="" /></p>
+<p>Guardé el proyecto en PSD.</p>
+<p><img src="{{context_path}}/content/resources/Globos_Captura_09_final.png" width="1144" height="656" alt="" /></p>
+<p>RESULTADO FINAL<br />Composición final de globos aerostáticos.</p>
+<p><img src="{{context_path}}/content/resources/Globos_Captura_03_relleno.png" width="1144" height="656" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797547913149-u953xpkwl","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ENUNCIADO<br />Edita la imagen de globos aerostáticos siguiendo las indicaciones del ejercicio.</p>\n<p>PROCESO<br />Abrí el archivo,</p>\n<p><img src=\"{{context_path}}/content/resources/Globos_Captura_01_original.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>dupliqué la capa,</p>\n<p><img src=\"{{context_path}}/content/resources/Globos_Captura_02_seleccion.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>seleccioné y separé los elementos necesarios,</p>\n<p><img src=\"{{context_path}}/content/resources/Globos_Captura_04_seleccion_objeto.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>ajusté la composición con Transformación libre y revisé los bordes.</p>\n<p><img src=\"{{context_path}}/content/resources/Globos_Captura_07_relleno_aplicado.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>Guardé el proyecto en PSD.</p>\n<p><img src=\"{{context_path}}/content/resources/Globos_Captura_09_final.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>RESULTADO FINAL<br />Composición final de globos aerostáticos.</p>\n<p><img src=\"{{context_path}}/content/resources/Globos_Captura_03_relleno.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs5mhfp-su4o3hy9t</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>05 · Jirafas</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>05 · Jirafas</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs5mhfp-su4o3hy9t</odePageId>
+      <odeBlockId>block-mxs5mjrl-ciu8gbm7g</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs5mhfp-su4o3hy9t</odePageId>
+          <odeBlockId>block-mxs5mjrl-ciu8gbm7g</odeBlockId>
+          <odeIdeviceId>idevice-1797547930256-0o27kukri</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ENUNCIADO<br />En jirafa2.jpg, elimina la jirafa original y reconstruye el pastizal. Incorpora una jirafa recortada de jirafa.jpg y una segunda copia a distinta escala.</p>
+<p>PROCESO<br />1. Abrí jirafa2.jpg y preparé la capa de trabajo.</p>
+<p><img src="{{context_path}}/content/resources/Jirafas_Captura_01_original.png" width="1144" height="656" alt="" /><br />2. Seleccioné la jirafa original y reconstruí el pastizal con Rellenar según el contenido.</p>
+<p><img src="{{context_path}}/content/resources/Jirafas_Captura_02_seleccion.png" width="1144" height="656" alt="" /><br />3. Refiné la zona con el Tampón de clonar.</p>
+<p><img src="{{context_path}}/content/resources/Jirafas_Captura_04_primera_jirafa.png" width="1144" height="656" alt="" /><br />4. Recorté la jirafa de jirafa.jpg.</p>
+<p><img src="{{context_path}}/content/resources/Jirafas_Captura_06_final.png" width="1144" height="656" alt="" /><br /><br /></p>
+<p><br />5. Guardé el montaje en PSD con las capas separadas.</p>
+<p><img src="{{context_path}}/content/resources/Jirafas_Captura_06_final.png" width="1144" height="656" alt="" /></p>
+<p>RESULTADO FINAL<br />Montaje con dos jirafas sobre el pastizal.</p>
+<p><img src="{{context_path}}/content/resources/Jirafas_Captura_06_final.png" width="1144" height="656" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797547930256-0o27kukri","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ENUNCIADO<br />En jirafa2.jpg, elimina la jirafa original y reconstruye el pastizal. Incorpora una jirafa recortada de jirafa.jpg y una segunda copia a distinta escala.</p>\n<p>PROCESO<br />1. Abrí jirafa2.jpg y preparé la capa de trabajo.</p>\n<p><img src=\"{{context_path}}/content/resources/Jirafas_Captura_01_original.png\" width=\"1144\" height=\"656\" alt=\"\" /><br />2. Seleccioné la jirafa original y reconstruí el pastizal con Rellenar según el contenido.</p>\n<p><img src=\"{{context_path}}/content/resources/Jirafas_Captura_02_seleccion.png\" width=\"1144\" height=\"656\" alt=\"\" /><br />3. Refiné la zona con el Tampón de clonar.</p>\n<p><img src=\"{{context_path}}/content/resources/Jirafas_Captura_04_primera_jirafa.png\" width=\"1144\" height=\"656\" alt=\"\" /><br />4. Recorté la jirafa de jirafa.jpg.</p>\n<p><img src=\"{{context_path}}/content/resources/Jirafas_Captura_06_final.png\" width=\"1144\" height=\"656\" alt=\"\" /><br /><br /></p>\n<p><br />5. Guardé el montaje en PSD con las capas separadas.</p>\n<p><img src=\"{{context_path}}/content/resources/Jirafas_Captura_06_final.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>\n<p>RESULTADO FINAL<br />Montaje con dos jirafas sobre el pastizal.</p>\n<p><img src=\"{{context_path}}/content/resources/Jirafas_Captura_06_final.png\" width=\"1144\" height=\"656\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+    <odePagStructure>
+      <odePageId>page-mxs5mhfp-su4o3hy9t</odePageId>
+      <odeBlockId>block-mxs5o0gf-bfavzr4pf</odeBlockId>
+      <blockName>Galería de imágenes</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs5mhfp-su4o3hy9t</odePageId>
+          <odeBlockId>block-mxs5o0gf-bfavzr4pf</odeBlockId>
+          <odeIdeviceId>idevice-1797547998542-ktnan4ih2</odeIdeviceId>
+          <odeIdeviceTypeName>image-gallery</odeIdeviceTypeName>
+          <htmlView><![CDATA[]]></htmlView>
+          <jsonProperties></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs68iml-pewxvayso</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>06 · Grulla</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>06 · Grulla</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs68iml-pewxvayso</odePageId>
+      <odeBlockId>block-mxs68l15-m06qqu08p</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs68iml-pewxvayso</odePageId>
+          <odeBlockId>block-mxs68l15-m06qqu08p</odeBlockId>
+          <odeIdeviceId>idevice-1797548958328-sfrdrhjz8</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ENUNCIADO</p>
+<p>Duplica el ave y ubícala en otro tramo de la rama. Ajusta el tamaño y deja que algunas hojas cubran parcialmente la base de la copia para integrarla con la vegetación.</p>
+<p><br /></p>
+<p>PROCESO</p>
+<p>1. Abrir grulla.jpg y conservar la capa original. </p>
+<p>2. Seleccionar la grulla con Selección de objeto o Lazo y crear una máscara de capa para limpiar el contorno.</p>
+<p><img src="{{context_path}}/content/resources/Selección del sujeto_ garza azul.png" width="1144" height="637" alt="" /></p>
+<p>3. Duplicar la capa del ave y usar Transformación libre para reducirla y moverla a otro tramo de la rama.</p>
+<p><img src="{{context_path}}/content/resources/Duplicar y escalar la garza.png" width="1144" height="637" alt="" /></p>
+<p>4. Ajustar la máscara para que las hojas de primer plano cubran parcialmente la base de la copia.</p>
+<p><img src="{{context_path}}/content/resources/Refinando la máscara de las garzas-1.png" width="1144" height="638" alt="" /></p>
+<p><br /></p>
+<p>5. Revisar el borde y guardar el montaje en formato PSD.</p>
+<p><img src="{{context_path}}/content/resources/Dos garzas azules al atardecer-2.png" width="1024" height="1536" alt="" /><br /></p>
+<p>RESULTADO FINAL</p>
+<p>La composición debe mostrar la grulla original y una copia más pequeña integrada en otro punto de la rama, con hojas parcialmente delante de su base.</p>
+<p><img src="{{context_path}}/content/resources/Dos garzas azules al atardecer-2.png" width="1024" height="1536" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797548958328-sfrdrhjz8","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ENUNCIADO</p>\n<p>Duplica el ave y ubícala en otro tramo de la rama. Ajusta el tamaño y deja que algunas hojas cubran parcialmente la base de la copia para integrarla con la vegetación.</p>\n<p><br /></p>\n<p>PROCESO</p>\n<p>1. Abrir grulla.jpg y conservar la capa original. </p>\n<p>2. Seleccionar la grulla con Selección de objeto o Lazo y crear una máscara de capa para limpiar el contorno.</p>\n<p><img src=\"{{context_path}}/content/resources/Selección del sujeto_ garza azul.png\" width=\"1144\" height=\"637\" alt=\"\" /></p>\n<p>3. Duplicar la capa del ave y usar Transformación libre para reducirla y moverla a otro tramo de la rama.</p>\n<p><img src=\"{{context_path}}/content/resources/Duplicar y escalar la garza.png\" width=\"1144\" height=\"637\" alt=\"\" /></p>\n<p>4. Ajustar la máscara para que las hojas de primer plano cubran parcialmente la base de la copia.</p>\n<p><img src=\"{{context_path}}/content/resources/Refinando la máscara de las garzas-1.png\" width=\"1144\" height=\"638\" alt=\"\" /></p>\n<p><br /></p>\n<p>5. Revisar el borde y guardar el montaje en formato PSD.</p>\n<p><img src=\"{{context_path}}/content/resources/Dos garzas azules al atardecer-2.png\" width=\"1024\" height=\"1536\" alt=\"\" /><br /></p>\n<p>RESULTADO FINAL</p>\n<p>La composición debe mostrar la grulla original y una copia más pequeña integrada en otro punto de la rama, con hojas parcialmente delante de su base.</p>\n<p><img src=\"{{context_path}}/content/resources/Dos garzas azules al atardecer-2.png\" width=\"1024\" height=\"1536\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs6aic1-xd9yei5md</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>07 · Ciudad del Cabo</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>07 · Ciudad del Cabo</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs6aic1-xd9yei5md</odePageId>
+      <odeBlockId>block-mxs6akos-wmd1phro8</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs6aic1-xd9yei5md</odePageId>
+          <odeBlockId>block-mxs6akos-wmd1phro8</odeBlockId>
+          <odeIdeviceId>idevice-1797549051196-ph1n0zmnh</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ENUNCIADO</p>
+<p>Tómate una foto de cuerpo entero, con los pies visibles y una iluminación parecida al paisaje. Retira a la persona original de la escena e incorpora tu fotografía con una máscara de capa. Coloca los pies sobre una roca y ajusta escala, luz y sombra.</p>
+<p><br /></p>
+<p>PROCESO</p>
+<p>1. Abrir Ciudad del Cabo.jpg y conservar una copia de la capa original.</p>
+<p>2. Retirar a la persona por zonas, reconstruyendo olas, horizonte y rocas.</p>
+<p>3. Recortar tu fotografía con una máscara de capa y colocarla sobre la roca.</p>
+<p>4. Ajustar tamaño, brillo y color en la capa propia.</p>
+<p>5. Añadir una sombra suave de contacto bajo los pies y guardar el montaje.</p>
+<p><br /></p>
+<p>RESULTADO FINAL</p>
+<p>Fotomontaje con la persona original retirada y tu figura integrada en la escena, con escala, iluminación y sombra coherentes. Incluye la fotografía original como miniatura en esta página.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797549051196-ph1n0zmnh","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ENUNCIADO</p>\n<p>Tómate una foto de cuerpo entero, con los pies visibles y una iluminación parecida al paisaje. Retira a la persona original de la escena e incorpora tu fotografía con una máscara de capa. Coloca los pies sobre una roca y ajusta escala, luz y sombra.</p>\n<p><br /></p>\n<p>PROCESO</p>\n<p>1. Abrir Ciudad del Cabo.jpg y conservar una copia de la capa original.</p>\n<p>2. Retirar a la persona por zonas, reconstruyendo olas, horizonte y rocas.</p>\n<p>3. Recortar tu fotografía con una máscara de capa y colocarla sobre la roca.</p>\n<p>4. Ajustar tamaño, brillo y color en la capa propia.</p>\n<p>5. Añadir una sombra suave de contacto bajo los pies y guardar el montaje.</p>\n<p><br /></p>\n<p>RESULTADO FINAL</p>\n<p>Fotomontaje con la persona original retirada y tu figura integrada en la escena, con escala, iluminación y sombra coherentes. Incluye la fotografía original como miniatura en esta página.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs6aw72-xj2x6l7y9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>08 · Retrato de práctica</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>08 · Retrato de práctica</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs6aw72-xj2x6l7y9</odePageId>
+      <odeBlockId>block-mxs6aykd-l85ykpkr2</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs6aw72-xj2x6l7y9</odePageId>
+          <odeBlockId>block-mxs6aykd-l85ykpkr2</odeBlockId>
+          <odeIdeviceId>idevice-1797549069181-enx26cayj</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ENUNCIADO</p>
+<p>En el retrato en blanco y negro, corrige manchas del rostro y cuello con el Pincel corrector puntual. Suaviza líneas marcadas con el Pincel corrector y conserva la textura de la piel y la expresión.</p>
+<p><br /></p>
+<p>PROCESO</p>
+<p>1. Abrir retrato.jpg y duplicar la capa original. Crear una capa vacía para el retoque.</p>
+<p><img src="{{context_path}}/content/resources/1.png" width="1144" height="632" alt="" /><br /></p>
+<p>2. Corregir manchas pequeñas con Pincel corrector puntual.</p>
+<p><img src="{{context_path}}/content/resources/2.png" width="1144" height="632" alt="" /></p>
+<p>3. Tomar una muestra de piel cercana y suavizar líneas de forma localizada con Pincel corrector.</p>
+<p><img src="{{context_path}}/content/resources/3.png" width="1144" height="632" alt="" /></p>
+<p>4. Ajustar la opacidad del retoque y comparar el antes y el después al 100 %.</p>
+<p><img src="{{context_path}}/content/resources/4.png" width="1144" height="632" alt="" /><br /></p>
+<p>RESULTADO FINAL</p>
+<p>Retrato con manchas y líneas suavizadas de manera sutil, manteniendo textura, rasgos y sonrisa. Añade una captura general y un acercamiento de la zona retocada.</p>
+<p><img src="{{context_path}}/content/resources/f.png" width="1086" height="1448" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797549069181-enx26cayj","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ENUNCIADO</p>\n<p>En el retrato en blanco y negro, corrige manchas del rostro y cuello con el Pincel corrector puntual. Suaviza líneas marcadas con el Pincel corrector y conserva la textura de la piel y la expresión.</p>\n<p><br /></p>\n<p>PROCESO</p>\n<p>1. Abrir retrato.jpg y duplicar la capa original. Crear una capa vacía para el retoque.</p>\n<p><img src=\"{{context_path}}/content/resources/1.png\" width=\"1144\" height=\"632\" alt=\"\" /><br /></p>\n<p>2. Corregir manchas pequeñas con Pincel corrector puntual.</p>\n<p><img src=\"{{context_path}}/content/resources/2.png\" width=\"1144\" height=\"632\" alt=\"\" /></p>\n<p>3. Tomar una muestra de piel cercana y suavizar líneas de forma localizada con Pincel corrector.</p>\n<p><img src=\"{{context_path}}/content/resources/3.png\" width=\"1144\" height=\"632\" alt=\"\" /></p>\n<p>4. Ajustar la opacidad del retoque y comparar el antes y el después al 100 %.</p>\n<p><img src=\"{{context_path}}/content/resources/4.png\" width=\"1144\" height=\"632\" alt=\"\" /><br /></p>\n<p>RESULTADO FINAL</p>\n<p>Retrato con manchas y líneas suavizadas de manera sutil, manteniendo textura, rasgos y sonrisa. Añade una captura general y un acercamiento de la zona retocada.</p>\n<p><img src=\"{{context_path}}/content/resources/f.png\" width=\"1086\" height=\"1448\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mxs6b8xi-xpuewye6y</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>09 · Retrato propio</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>09 · Retrato propio</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mxs6b8xi-xpuewye6y</odePageId>
+      <odeBlockId>block-mxs6bbec-w76crv0xv</odeBlockId>
+      <blockName>Texto</blockName>
+      <iconName></iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mxs6b8xi-xpuewye6y</odePageId>
+          <odeBlockId>block-mxs6bbec-w76crv0xv</odeBlockId>
+          <odeIdeviceId>idevice-1797549085812-sqdfa385e</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>ENUNCIADO</p>
+<p>Tómate una fotografía de rostro con luz suave. Retoca manchas temporales, brillos o detalles que distraigan y mejora la luminosidad con Curvas o Niveles. Conserva la textura natural de la piel y tu expresión.</p>
+<p><br /></p>
+<p>PROCESO</p>
+<p>1. Abrir tu retrato y duplicar la capa original. Crear una capa de retoque y corregir de forma localizada manchas y brillos.</p>
+<p><img src="{{context_path}}/content/resources/11.png" width="1144" height="672" alt="" /></p>
+<p>2. Aplicar Curvas o Niveles para mejorar la luminosidad.</p>
+<p><img src="{{context_path}}/content/resources/3d.png" width="1144" height="672" alt="" /></p>
+<p>3. Ajustar la opacidad si el retoque se ve demasiado intenso.</p>
+<p><img src="{{context_path}}/content/resources/3f.png" width="1144" height="672" alt="" /></p>
+<p>4. Comparar el antes y después al 100 % y a tamaño completo.</p>
+<p><img src="{{context_path}}/content/resources/4d.png" width="1144" height="921" alt="" /><br /></p>
+<p>RESULTADO FINAL</p>
+<p>Retrato propio con retoque localizado y luz equilibrada, conservando rasgos y textura. Incluye comparación antes/después y un acercamiento del detalle corregido.</p>
+<p></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1797549085812-sqdfa385e","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>ENUNCIADO</p>\n<p>Tómate una fotografía de rostro con luz suave. Retoca manchas temporales, brillos o detalles que distraigan y mejora la luminosidad con Curvas o Niveles. Conserva la textura natural de la piel y tu expresión.</p>\n<p><br /></p>\n<p>PROCESO</p>\n<p>1. Abrir tu retrato y duplicar la capa original. Crear una capa de retoque y corregir de forma localizada manchas y brillos.</p>\n<p><img src=\"{{context_path}}/content/resources/11.png\" width=\"1144\" height=\"672\" alt=\"\" /></p>\n<p>2. Aplicar Curvas o Niveles para mejorar la luminosidad.</p>\n<p><img src=\"{{context_path}}/content/resources/3d.png\" width=\"1144\" height=\"672\" alt=\"\" /></p>\n<p>3. Ajustar la opacidad si el retoque se ve demasiado intenso.</p>\n<p><img src=\"{{context_path}}/content/resources/3f.png\" width=\"1144\" height=\"672\" alt=\"\" /></p>\n<p>4. Comparar el antes y después al 100 % y a tamaño completo.</p>\n<p><img src=\"{{context_path}}/content/resources/4d.png\" width=\"1144\" height=\"921\" alt=\"\" /><br /></p>\n<p>RESULTADO FINAL</p>\n<p>Retrato propio con retoque localizado y luz equilibrada, conservando rasgos y textura. Incluye comparación antes/después y un acercamiento del detalle corregido.</p>\n<p></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
